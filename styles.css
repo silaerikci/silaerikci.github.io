@@ -255,6 +255,11 @@ main.home { padding-top: clamp(44px, 9vh, 110px); }
   font-weight: 600;
   line-height: 1.6;
 }
+.pub-links .links-label {
+  margin-right: 8px;
+  color: var(--muted);
+  font-weight: 400;
+}
 .pub-links .sep {
   margin: 0 6px;
   color: #d8cfcc;
