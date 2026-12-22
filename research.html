@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-11-22a">
+  <link rel="stylesheet" href="styles.css?v=2026-12-22a">
   <link rel="canonical" href="https://silaerikci.github.io/research.html">
 </head>
 <body>
@@ -53,14 +53,19 @@
       <h2 class="section-title">Work in Progress</h2>
 
       <!-- PLAIN LIST: to add a paper, copy one <article class="paper"> ... </article> block -->
-      <div class="paper-list">
-        <article class="paper">
+      <article class="paper-card">
+        <figure class="paper-thumb">
+          <img src="images/annuaire_oriental_1927.jpg" alt="Upper part of the worn 1927 cover of the Annuaire Oriental, titled in French, English and German" width="360" height="270">
+          <figcaption><em>Annuaire Oriental</em>, 1927, cover (detail). SALT Research.</figcaption>
+        </figure>
+        <div class="paper-body">
           <h3 class="paper-title">Oriental Directories: Digitization Method and Codebook</h3>
           <p class="paper-meta">Turkey, <span class="nb">1927&ndash;1948</span></p>
+          <p class="paper-summary">A new firm-level dataset of merchants and businesses in cities across Turkey, built from the listings of a commercial directory published in Istanbul.</p>
           <div class="pub-links"><button type="button" class="toggle-abstract" aria-expanded="false" aria-controls="abs-4">abstract</button></div>
           <p class="abstract" id="abs-4" hidden>This paper documents the construction of a new firm-level dataset covering cities across Turkey between 1927 and 1948, based on the digitization of the <em>Annuaire Oriental</em>, a commercial directory published in Istanbul. I use multimodal large language models in a multi-stage pipeline: selection of the Turkey pages, structured transcription of page images (trade headings, names, addresses, and advertisements), automated consistency checks, standardization of place names and addresses, and classification of entries by sector, role in trade, ownership structure, legal form, and ethnicity estimated from names. Address parsing and the ownership, legal form, and ethnicity classifications are evaluated against hand-coded data. The dataset currently contains around 124,000 entries from eleven volumes and 2,600 pages, and ongoing work links firms across volumes to give it a panel structure. It provides a new source for studying trade, industrial policy, and the displacement of minority merchants in the early decades of the Turkish Republic.</p>
-        </article>
-      </div>
+        </div>
+      </article>
 
       <h2 class="section-title">Pre-PhD Research</h2>
 

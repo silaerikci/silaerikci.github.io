@@ -242,6 +242,8 @@ main.home { padding-top: clamp(44px, 9vh, 110px); }
   line-height: 1.4;
 }
 .paper-card .paper-body { flex: 1; min-width: 0; }
+/* text vertically centered beside the image; moves up when the abstract opens */
+.paper-card .paper-body { align-self: center; }
 .paper-card .paper-summary { margin-top: 10px; }
 
 /* Links row under each paper, Teti-style: abstract | pdf | slides */
@@ -302,6 +304,7 @@ main.home { padding-top: clamp(44px, 9vh, 110px); }
 
 @media (max-width: 720px) {
   .paper-card { flex-direction: column; gap: 16px; padding: 16px; }
+  .paper-card .paper-body { align-self: stretch; }
   .paper-thumb { flex-basis: auto; width: 100%; }
   .paper-thumb img { width: 100%; }
 }
